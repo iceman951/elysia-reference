@@ -5,8 +5,8 @@
 		"name": "elysiajs/documentation",
 		"repository": "https://github.com/elysiajs/documentation",
 		"branch": "main",
-		"commit": "f68573703415eb3df63ff02851013148fea4748f",
-		"commitDate": "2026-09-11T00:35:47+03:00",
+		"commit": "bb88abe2adc8289cd3c35df8aabd3bcd6057cfa8",
+		"commitDate": "2026-11-17T12:10:31+07:00",
 		"siteUrl": "https://elysiajs.com",
 		"license": "MIT",
 		"licenseSha256": "139c2b5b5370aaf2bc08f0ef98bd90984c01ecec9448a6f93297f8ee28d2c938",
@@ -1109,9 +1109,9 @@
 		},
 		{
 			"source": "docs/integrations/prisma.md",
-			"sourceSha256": "3a7b4f076a0aa2d472a972c3842394b6aae27efedbd80083ab9707ba33cf2697",
+			"sourceSha256": "576e643eceeef980862d2bd9a3a9c6662800b32a594200ca411359b344eb2321",
 			"output": "src/content/docs/integrations/prisma.mdx",
-			"outputSha256": "176a1a117a46f53b87794c6f35907ed1c0cfb49002acaf30673378b0941687b8",
+			"outputSha256": "ca70171fc97c800216cb46e09014560585e99ca9141f69204a88624987e86c21",
 			"slug": "integrations/prisma",
 			"title": "Prisma",
 			"upstreamUrl": "https://elysiajs.com/integrations/prisma",
@@ -1128,7 +1128,7 @@
 				"label": "Prisma",
 				"order": 58
 			},
-			"lastModified": "2026-04-03T15:06:52+02:00"
+			"lastModified": "2026-11-03T20:25:02+05:30"
 		},
 		{
 			"source": "docs/integrations/react-email.md",
@@ -1592,9 +1592,9 @@
 		},
 		{
 			"source": "docs/patterns/websocket.md",
-			"sourceSha256": "649863a766b4c049d4bb8b2fa129f2a7389ff9563c900b68271e3f799d7035d7",
+			"sourceSha256": "ac2e30ea301b4aeef41416a93ca98ce2aedb61c4ab25d6750dbe540b402464b1",
 			"output": "src/content/docs/patterns/websocket.mdx",
-			"outputSha256": "51beaf418758bcba321740fd766a22fdf8502c2b19b6455701075fc954dde6b5",
+			"outputSha256": "f4b882da17326e503b24f10d2c13ec75af45a81b53249ae70ea118444f4f463b",
 			"slug": "patterns/websocket",
 			"title": "WebSocket",
 			"upstreamUrl": "https://elysiajs.com/patterns/websocket",
@@ -1611,7 +1611,7 @@
 				"label": "Web Socket",
 				"order": 24
 			},
-			"lastModified": "2026-03-05T04:42:08+07:00"
+			"lastModified": "2026-11-03T09:47:02Z"
 		},
 		{
 			"source": "docs/plugins/bearer.md",
@@ -1822,9 +1822,9 @@
 		},
 		{
 			"source": "docs/plugins/overview.md",
-			"sourceSha256": "0e90a4b56a62b632926388c60f60dcb1c8f8e5003759f759dbba43c72e107e80",
+			"sourceSha256": "55308c868a6e1fa64986f5f2e56809de4135b93f74ed8728f61943bcc4ce9f05",
 			"output": "src/content/docs/plugins/overview.mdx",
-			"outputSha256": "c657f2b14b2a91f4f03053bf085b70bf4e055da5394a26df185fb750e4816a97",
+			"outputSha256": "f78d7f2253ff84c39a2353f4412e7d168d5325801232bdfea96765c7a2c1d605",
 			"slug": "plugins/overview",
 			"title": "Overview",
 			"upstreamUrl": "https://elysiajs.com/plugins/overview",
@@ -1841,7 +1841,7 @@
 				"label": "Overview",
 				"order": 35
 			},
-			"lastModified": "2026-09-11T00:35:47+03:00"
+			"lastModified": "2026-11-16T00:25:26-03:00"
 		},
 		{
 			"source": "docs/plugins/server-timing.md",

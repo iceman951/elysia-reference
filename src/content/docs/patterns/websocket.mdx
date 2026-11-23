@@ -2,7 +2,7 @@
 title: WebSocket
 description: Elysia's WebSocket implementation. Start by declaring WebSocket route with "ws". WebSocket is a real-time protocol for communication between your client and server.
 editUrl: https://github.com/elysiajs/documentation/edit/main/docs/patterns/websocket.md
-lastUpdated: 2026-03-04T21:42:08.000Z
+lastUpdated: 2026-11-03T09:47:02.000Z
 upstream:
   path: docs/patterns/websocket.md
   url: https://elysiajs.com/patterns/websocket
@@ -223,7 +223,11 @@ drain(
 
 ## parse
 
-`Parse` middleware to parse the request before upgrading the HTTP connection to WebSocket.
+`Parse` middleware to parse the incoming WebSocket message before validation.
+
+:::tip
+`parse` was previously named `transformMessage`.
+:::
 
 ## beforeHandle
 
@@ -234,10 +238,6 @@ Ideal place for validation.
 ## transform
 
 `Transform` middleware which execute before validation.
-
-## transformMessage
-
-Like `transform`, but execute before validation of WebSocket message
 
 ## header
 
