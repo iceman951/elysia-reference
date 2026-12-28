@@ -4,8 +4,8 @@
 		"name": "elysiajs/documentation",
 		"repository": "https://github.com/elysiajs/documentation",
 		"branch": "main",
-		"commit": "f68573703415eb3df63ff02851013148fea4748f",
-		"commitDate": "2026-09-11T00:35:47+03:00",
+		"commit": "ae81fce8b88f7bdbaf7c6b31dc97d446ef01fea3",
+		"commitDate": "2026-12-28T10:18:14+07:00",
 		"siteUrl": "https://elysiajs.com",
 		"license": "MIT",
 		"licenseSha256": "139c2b5b5370aaf2bc08f0ef98bd90984c01ecec9448a6f93297f8ee28d2c938",
@@ -49,7 +49,7 @@
 					"code": "interactive-component",
 					"message": "<Playground> (interactive example) requires the official site's Vue runtime; replaced with a link to the original page. The original markup is preserved in an MDX comment.",
 					"file": "docs/at-glance.md",
-					"line": 55,
+					"line": 60,
 					"source": "<Playground\n    :elysia=\"demo1\"\n    :alias=\"{\n        '/user/:id': '/user/1'\n    }\"\n    :mock=\"{\n        '/user/:id': {\n            GET: '1'\n        },\n        '/form': {\n            POST: JSON.stringify({\n                hello: 'Elysia'\n            })\n        }\n    }\"\n/>"
 				},
 				{
@@ -57,7 +57,7 @@
 					"code": "interactive-component",
 					"message": "<Playground> (interactive example) requires the official site's Vue runtime; replaced with a link to the original page. The original markup is preserved in an MDX comment.",
 					"file": "docs/at-glance.md",
-					"line": 121,
+					"line": 126,
 					"source": "<Playground\n    :elysia=\"demo2\"\n    :alias=\"{\n        '/user/:id': '/user/123'\n    }\"\n    :mock=\"{\n        '/user/:id': {\n            GET: '123'\n        },\n    }\"\n/>"
 				},
 				{

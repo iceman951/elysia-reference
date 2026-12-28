@@ -4,7 +4,7 @@ The pages under `src/content/docs/` that carry an `upstream` frontmatter block, 
 `public/upstream/`, are derived from the official ElysiaJS documentation:
 
 - Repository: https://github.com/elysiajs/documentation
-- Commit: f68573703415eb3df63ff02851013148fea4748f (2026-09-11T00:35:47+03:00)
+- Commit: ae81fce8b88f7bdbaf7c6b31dc97d446ef01fea3 (2026-12-28T10:18:14+07:00)
 - License: MIT — the complete license text is in [LICENSE](./LICENSE) (Copyright 2022 saltyAom).
 
 The content was converted from VitePress Markdown to Starlight MDX by `scripts/docs/import.ts`.
